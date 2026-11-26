@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pkl
+.venv/
+venv/
+.env/
+
+# Streamlit and credentials
+.streamlit/secrets.toml
+.env
+.env.*
+!.env.example
+
+# Local study/session output
+session_state*.json
+messages.json
+
+# Generated analysis output
+shap_global_bar.png
+!/images/shap_global_bar.png
+shap_global_values.json
+shap_plot_*.png
+prediction_model/data/optimal_ranges_long.csv
+prediction_model/data/optimal_values.csv
+prediction_model/data/optimal_values_long.csv
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
