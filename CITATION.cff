@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Cropify"
+abstract: >-
+  Cropify is the experimental Streamlit application used in our
+  explainable-AI study. It combines a neural-network crop recommendation
+  model, global SHAP feature importance, an LLM-based decision assistant,
+  and the study workflow for decisions, certainty ratings, and feedback.
+authors:
+  - family-names: Zmijewski
+    given-names: Philipp
+  - family-names: Ciftci
+    given-names: Seyyid Ahmed
+version: 1.0.0
+license: Apache-2.0
+repository-code: "https://github.com/pehzet/cropify"
+keywords:
+  - explainable AI
+  - SHAP
+  - large language models
+  - decision support
+  - user study
+  - Streamlit

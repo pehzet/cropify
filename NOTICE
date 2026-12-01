@@ -1,0 +1,10 @@
+Cropify
+Copyright 2024-2026 The Cropify authors (see CITATION.cff)
+
+This product includes data derived from the Crop Recommendation Dataset
+by Atharva Ingle, licensed under the Apache License, Version 2.0:
+https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset
+
+The files in prediction_model/data/ are derived from this dataset. The
+training data was modified for the study: its set of crop labels and its
+number of rows differ from the original release.

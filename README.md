@@ -31,7 +31,7 @@ Local session exports, credentials, caches, debug files, duplicated or unused ge
 
 ## Dataset
 
-The model and the decision tasks are based on the [Crop Recommendation Dataset](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset) by Atharva Ingle (Kaggle). Please refer to the Kaggle page for the dataset's terms of use.
+The model and the decision tasks are based on the [Crop Recommendation Dataset](https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset) by Atharva Ingle (Kaggle), which is licensed under the Apache License 2.0.
 
 `prediction_model/data/Crop_recommendation.csv` is the adapted version used in the study. It contains 1,697 rows with 15 crop labels and seven features (N, P, K, temperature, humidity, pH, rainfall). Its set of crop labels and its number of rows differ from the original Kaggle release.
 
@@ -101,3 +101,13 @@ The model training implementation is in `prediction_model/neural_network.py`. Th
 ## Survey
 
 `lime_survey/cropify_survey.lss` is the LimeSurvey export of the questionnaire around the app (consent, randomized group assignment, links to the app, and post-task scales). It can be imported into LimeSurvey. The following details were redacted for publication: the links to the two app deployments (replaced by `cropify-treatment.example.org` and `cropify-control.example.org`), the Prolific completion code, and the contact e-mail address.
+
+## Citation
+
+If you use Cropify, please cite it with the metadata in [`CITATION.cff`](CITATION.cff). GitHub offers this citation under "Cite this repository" on the repository page.
+
+## License
+
+Copyright 2024-2026 The Cropify authors.
+
+This repository is licensed under the [Apache License 2.0](LICENSE). The license covers the code, the trained model, the survey export, and the data files. The data in `prediction_model/data/` is derived from the Crop Recommendation Dataset by Atharva Ingle, which is also licensed under the Apache License 2.0. See [`NOTICE`](NOTICE) for the attribution.
